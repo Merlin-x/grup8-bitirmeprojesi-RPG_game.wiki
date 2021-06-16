@@ -1,1 +1,1 @@
-https://tr.wikipedia.org/wiki/Rpg_projesi
+wiki link: https://tr.wikipedia.org/wiki/Rpg_projesi
